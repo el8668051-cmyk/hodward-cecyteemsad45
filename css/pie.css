@@ -1,0 +1,143 @@
+body{
+ background-color: rgb(56, 121, 227);
+ padding-bottom: 60px;
+
+}
+
+
+
+header{
+ background-color: rgb(160, 241, 250);
+}
+
+nav{
+ text-align: right;
+ margin-right: 60px;
+ margin-left: 60px;
+
+}
+
+
+ul{
+ padding-top: 5px;
+ padding-bottom: 5px;
+
+}
+
+li{
+ display: inline;
+ background-color: rgb(204, 235, 95);
+ padding-top: 5px;
+ padding-bottom: 5px;
+ margin-left: 10px;
+
+}
+
+a{
+ text-decoration: none;
+ padding: 5px;
+
+}
+
+a:hover{
+ background-color: rgb(223, 156, 55);
+ color: rgb(204, 235, 95);
+
+}
+
+
+
+h1{
+ float: center;
+ padding: 20px 20px;
+
+}
+
+
+
+h2{
+ text-align: center;
+ padding: 40px 0px;
+
+}
+
+
+main{
+ background-color: rgba(255, 253, 73, 0.75);
+ width: 100%;
+ margin-left:auto;
+ margin-right:auto;
+ padding-bottom: 200px;
+
+}
+
+
+p{
+ text-align: justify;
+
+}
+ 
+
+video{
+ width: 90%;
+ margin-left: 50px;
+
+}
+
+footer{
+ background-color: rgb(233, 128, 52);
+  margin-top: 40px;
+ margin-bottom: -60px;
+ padding-top: 60px;
+ padding-bottom: 60px;
+
+}
+
+footer p{
+ text-align: center;
+
+}
+
+
+.limpiar{
+ clear: both;
+
+}
+
+
+
+.columnas{
+ width: 40%;
+ float: left;
+ margin-left: 60px;
+ margin-right: 40px;
+
+}
+
+
+
+.normal{
+ margin: 40px 60px;
+
+}
+
+
+
+.logo{
+ float: left;
+ width: 100px;
+ padding: 40px 20px;
+
+}
+
+
+
+.imagen{
+ width: 90%;
+ margin-left: 55px;
+
+}
+
+
+
+
